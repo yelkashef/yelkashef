@@ -1,48 +1,52 @@
 # Yousef Elkashef
 
-**AI Engineer · AI automation and agentic systems** · Cairo, Egypt · Arabic and English
+**AI Engineer · RAG, AI agents, n8n automation and full-stack AI apps** · Cairo, Egypt · Arabic and English
 
-I build AI systems that take slow, manual work off teams: RAG assistants, multi-agent pipelines, voice agents, n8n automations and full-stack AI apps. Today I am the AI Engineer at Masar Architects, where I build AI systems for teams across the company that cut manual work and raise productivity with less time and money. I also run GrowStation Studio, a small AI studio.
+I build AI systems that take slow, manual work off teams. Today I am the AI Engineer at Masar Architects, where I build AI systems for teams across the company that cut manual work and raise productivity with less time and money. I also run GrowStation Studio, a small AI studio, and built GrowStation, a live AI marketing platform.
 
-Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.com/work?via=direct)** · LinkedIn: **[linkedin.com/in/yousef-elkashef](https://www.linkedin.com/in/yousef-elkashef)**
+**Portfolio:** [growstation-ai.com/work](https://growstation-ai.com/work?via=direct) · **LinkedIn:** [linkedin.com/in/yousef-elkashef](https://www.linkedin.com/in/yousef-elkashef)
 
----
+> Most of my work is client or employer work, so the code is private. Each project below is written as a case study: the problem, how the system works, the stack and the result.
 
 ## Projects
 
-| # | Project | Type | Headline result |
+| # | Project | Type | Result |
 |---|---|---|---|
-| 1 | [Tender and contract audit RAG](#1-tender-and-contract-audit-rag) | RAG · Document AI | Review cut from about 2 months to 6 hours |
-| 2 | [GrowStation](#2-growstation) | Full AI app · Multi-agent | 150+ coordinated agents, live in production |
-| 3 | [Masar CRM](#3-masar-crm-in-build) | AI-first B2B CRM | Targeting and revenue waves live |
-| 4 | [Sales research and outreach system](#4-sales-research-and-outreach-system) | Automation · Arabic AI | Every contact arrives with an Arabic brief and a tailored email |
-| 5 | [Cold email system](#5-cold-email-system) | Automation · Outreach | Every reply stops the sequence on its own |
-| 6 | [Voice AI receptionist](#6-voice-ai-receptionist) | Voice AI | Most manual phone work removed |
-| 7 | [AI meeting and knowledge assistant](#7-ai-meeting-and-knowledge-assistant) | RAG · Assistant | Searchable audit trail of every decision |
-| 8 | [Legal document assistant](#8-legal-document-assistant) | RAG · Legal | Faster clause lookup, every step logged |
-| 9 | [Recruitment CRM](#9-recruitment-crm) | CRM · Automation | Intake and scoring automated |
-| 10 | [Competitor analysis engine](#10-competitor-analysis-engine) | Scraping · AI research | 300+ videos analyzed |
-| 11 | [Brand bible pipeline](#11-brand-bible-pipeline) | Multi-agent · Structured outputs | 12 structured sections behind every piece of content |
-| 12 | [LinkedIn posting agent](#12-linkedin-posting-agent) | RAG · Content agent | Posts 3 times a day on its own |
-| 13 | [Beyond the Map](#13-beyond-the-map) | Website · Booking system | 74 of 74 end-to-end checks passed before launch |
-| 14 | [Claude Code engineering setup](#14-claude-code-engineering-setup) | AI coding agents | Ships and maintains production apps |
+| 1 | [Tender and contract audit RAG](#1-tender-and-contract-audit-rag) | RAG · Document AI · client | Review cut from about 2 months to 6 hours |
+| 2 | [GrowStation](#2-growstation) | Full AI app · Multi-agent · my product | 150+ coordinated agents, live in production |
+| 3 | [Masar CRM](#3-masar-crm-in-build) | AI-first B2B CRM · employer | AI search: 20 of 20 test queries found in the top 3 |
+| 4 | [AI automation for teams, Masar Architects](#4-ai-automation-for-teams-masar-architects) | Automation · Arabic AI · employer | Every contact arrives with an Arabic brief and a tailored email |
+| 5 | [Cold email system](#5-cold-email-system) | Automation · Outreach · internal | Every reply stops the sequence on its own |
+| 6 | [Voice AI receptionist](#6-voice-ai-receptionist) | Voice AI · client | Most manual phone work removed |
+| 7 | [AI meeting and knowledge assistant](#7-ai-meeting-and-knowledge-assistant) | RAG · Assistant · client | Searchable audit trail of every decision |
+| 8 | [Legal document assistant](#8-legal-document-assistant) | RAG · Legal · client | Faster clause lookup, every step logged |
+| 9 | [Recruitment CRM](#9-recruitment-crm) | CRM · Automation · client | Intake and scoring automated |
+| 10 | [Competitor analysis engine](#10-competitor-analysis-engine) | Scraping · AI research · client | 300+ videos analyzed |
+| 11 | [Brand bible pipeline](#11-brand-bible-pipeline) | Multi-agent · Structured outputs · my product | 12 structured sections behind every piece of content |
+| 12 | [LinkedIn posting agent](#12-linkedin-posting-agent) | RAG · Content agent · internal | Posts 3 times a day on its own |
+| 13 | [Beyond the Map](#13-beyond-the-map) | Website · Booking system · client | 74 of 74 end-to-end checks passed before launch |
+| 14 | [Claude Code engineering setup](#14-claude-code-engineering-setup) | AI coding agents · how I build | Ships and maintains production apps |
+
+**Stack:** OpenAI, Claude and Gemini APIs · RAG (chunking, embeddings, Supabase pgvector) · structured outputs · multi-agent systems · voice AI (Retell) · n8n · REST and GraphQL APIs · webhooks · OAuth · React / Vite · Express / TypeScript · Python · Supabase / PostgreSQL / RLS · Cloudflare Pages and Workers · Docker · Claude Code · OpenAI Codex
 
 ---
 
 ## 1. Tender and contract audit RAG
-**Oil and gas company, Kuwait** · A RAG audit pipeline that reads tender, contract and bidder-query PDFs and turns them into traceable risk reports.
+**Oil and gas company, Kuwait (client, code private)** · A RAG audit pipeline that reads tender, contract and bidder-query PDFs and turns them into traceable risk reports.
 
 **Problem:** every tender meant weeks of manual reading across legal, technical and commercial documents, and each reviewer reported findings in a different format.
 
-**How it works**
-1. Ingest tender, contract and bidder-query PDFs.
-2. Parse, chunk and embed them into a vector database.
-3. Extract risks, obligations, inconsistencies and key fields with structured LLM outputs.
-4. Assemble one report where every finding links back to its source page.
+```mermaid
+flowchart LR
+    A["Tender, contract and<br/>bidder-query PDFs"] --> B["Parse and chunk"]
+    B --> C["Embed into a<br/>vector database"]
+    C --> D["LLM extraction with structured outputs:<br/>risks, obligations, inconsistencies, key fields"]
+    D --> E["One report, every finding<br/>linked to its source page"]
+```
 
 **Stack:** RAG · embeddings · vector database · PDF parsing · structured outputs
 
-**Result:** manual review went from about **2 months to 6 hours**, with one standard format for legal, technical, commercial and bidder-query analysis.
+**Result:** manual review went from about **2 months to 6 hours**, with one standard format for legal, technical, commercial and bidder-query analysis, and every finding traceable to the page it came from.
 
 ---
 
@@ -51,12 +55,14 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Problem:** small brands need a full marketing team's output without hiring one or learning a dozen tools.
 
-**How it works**
-1. Onboarding forms and guided interviews capture the brand.
-2. Agents analyze the brand and its competitors.
-3. A 12-section Brand Bible becomes the foundation for everything.
-4. Agents plan, create and schedule content.
-5. The owner approves, then it publishes.
+```mermaid
+flowchart LR
+    A["Onboarding forms and<br/>guided interviews"] --> B["Brand and<br/>competitor analysis"]
+    B --> C["12-section<br/>Brand Bible"]
+    C --> D["Agents plan, create<br/>and schedule content"]
+    D --> E{"Owner<br/>approves"}
+    E --> F["Publish"]
+```
 
 **Stack:** React · TypeScript · Express · Supabase · PostgreSQL with row-level security · n8n · Claude · OpenAI · Gemini · Cloudflare
 
@@ -65,28 +71,42 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 ---
 
 ## 3. Masar CRM (in build)
-**Masar Architects** · An AI-first B2B sales CRM for the company's sales agents, where every rule is set per company. The company record is the centre of the app, and the AI does the repetitive work while a person approves every message that goes out.
+**Masar Architects (employer, code private)** · An AI-first B2B sales CRM for the company's sales agents, where every rule is set per company. The company record is the centre of the app, and the AI does the repetitive work while a person approves every message that goes out.
 
-**Problem:** sales agents spent their time on repetitive CRM work (tracking connections and replies, researching accounts, drafting follow-ups) instead of selling.
+**Problem:** sales agents did repetitive work by hand (LinkedIn connections, tracking message status, drafting replies), and their existing CRM could not automate it.
+
+```mermaid
+flowchart LR
+    A["Ideal-customer rules +<br/>daily buying signals"] --> B["Fit, Why and Why now<br/>for every company"]
+    B --> C["AI drafts the next step<br/>in the agent's own style"]
+    C --> D{"Sales agent<br/>approves"}
+    D --> E["LinkedIn, WhatsApp<br/>or email"]
+    E --> F["Replies read, timeline updated,<br/>next step suggested"]
+```
 
 **What the finished product does**
-1. **Targeting:** every company gets a Fit score, a Why and a Why now, from the company's own ideal-customer rules and daily buying signals (new projects, hiring, news). Buying-center map per account and automatic job-change detection.
+1. **Targeting:** a Fit score, a Why and a Why now for every company, from the company's own ideal-customer rules and daily buying signals (new projects, hiring, news). Buying-center map per account and automatic job-change detection.
 2. **Revenue:** deal scores and risk flags, a pipeline page, a forecast, a team leaderboard and AI coaching points per sales agent.
 3. **Auto-capture:** business email and calendar sync (Gmail and Outlook), one timeline per company and person, an AI meeting notetaker, and a "Needs your OK" queue where the AI proposes updates and the agent approves them.
 4. **AI brain:** "Ask the CRM" questions in plain language, a messaging matrix with proof points, AI sequences written in each agent's own style, reply reading and next-step suggestions, and an Arabic quality score.
 5. **Outreach:** LinkedIn, WhatsApp and email sequences from one place, with every message approved by the sales agent before it goes out.
 6. **Built for teams:** Member, Team Leader and Company admin roles, one company owned by one agent, Arabic and English, light and dark.
 
-**Stack:** React · TypeScript · Supabase (PostgreSQL, row-level security, Edge Functions, Vault) · n8n AI workers on low-cost models with quality checks · pgTAP (1,000+ tests) · Chrome extension
+**How it is measured:** AI search eval: 20 of 20 test queries returned the right record in the top 3, in about 4 seconds and $0.0005 per search. 1,000+ database tests (pgTAP) pass on a clean rebuild.
+
+**Stack:** React · TypeScript · Supabase (PostgreSQL, row-level security, Edge Functions, Vault) · n8n AI workers on low-cost models with quality checks · pgTAP · Chrome extension
 
 **Status:** the targeting and revenue waves are live; email and calendar capture is in build, then the AI brain.
 
 ---
 
-## 4. Sales research and outreach system
-**Masar Architects, Cairo** · An AI pipeline that finds, qualifies and briefs real-estate developers for the sales team, delivered as CRM-ready sheets.
+<details>
+<summary><b>4. AI automation for teams, Masar Architects</b> · every contact arrives with an Arabic brief and a tailored email</summary>
 
-**Problem:** sales agents found and researched developers by hand, and outreach was generic.
+## 4. AI automation for teams, Masar Architects
+**Masar Architects, Cairo (employer, code private)** · I build AI systems for teams across the company that cut manual work and raise productivity with less time and money. One of them is the sales team's research and outreach pipeline, delivered as CRM-ready sheets.
+
+**Problem:** the sales team researched real-estate developers by hand, and outreach was generic.
 
 **How it works**
 1. Source developer accounts with Apollo and n8n.
@@ -100,10 +120,13 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Result:** repetitive CRM tasks automated across teams; every contact arrives with an Arabic brief and a tailored email; the first signal run surfaced 64 dated project signals.
 
----
+</details>
+
+<details>
+<summary><b>5. Cold email system</b> · every reply stops the sequence on its own</summary>
 
 ## 5. Cold email system
-**GrowStation, internal** · The cold email engine GrowStation runs for itself: it writes, sends, listens and stops on its own.
+**GrowStation (internal)** · The cold email engine GrowStation runs for itself: it writes, sends, listens and stops on its own.
 
 **Problem:** personal outreach at volume is slow by hand and risky when sends, replies and opt-outs are not tracked.
 
@@ -119,10 +142,13 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Result:** every reply stops the sequence automatically, and sends never exceed a mailbox's daily allowance.
 
----
+</details>
+
+<details>
+<summary><b>6. Voice AI receptionist</b> · most manual phone work removed</summary>
 
 ## 6. Voice AI receptionist
-**Dental clinic** · A voice agent answers the clinic's calls and manages appointments in every doctor's calendar.
+**Dental clinic (client, code private)** · A voice agent answers the clinic's calls and manages appointments in every doctor's calendar.
 
 **Problem:** staff spent much of the day on the phone booking and rescheduling, and calendars drifted out of sync.
 
@@ -137,10 +163,13 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Result:** most manual phone work removed, every doctor's calendar in sync, automated daily briefings.
 
----
+</details>
+
+<details>
+<summary><b>7. AI meeting and knowledge assistant</b> · searchable audit trail of every decision</summary>
 
 ## 7. AI meeting and knowledge assistant
-**US client** · A transcript-to-RAG assistant that remembers client decisions and acts on them.
+**US client (code private)** · A transcript-to-RAG assistant that remembers client decisions and acts on them.
 
 **Problem:** decisions made in meetings were scattered across notes, and follow-ups depended on memory.
 
@@ -154,10 +183,13 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Result:** less context switching and a searchable audit trail of every decision.
 
----
+</details>
+
+<details>
+<summary><b>8. Legal document assistant</b> · faster clause lookup, every step logged</summary>
 
 ## 8. Legal document assistant
-**Law office, Saudi Arabia** · A contract and case-file RAG assistant that retrieves clauses, summarizes complex text and drafts follow-ups.
+**Law office, Saudi Arabia (client, code private)** · A contract and case-file RAG assistant that retrieves clauses, summarizes complex text and drafts follow-ups.
 
 **Problem:** finding the right clause across long contracts and case files took hours, with no record of what was checked.
 
@@ -172,10 +204,13 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Result:** faster clause lookup with full traceability of every retrieval and action.
 
----
+</details>
+
+<details>
+<summary><b>9. Recruitment CRM</b> · intake and scoring automated</summary>
 
 ## 9. Recruitment CRM
-**Recruitment agency** · An end-to-end recruitment CRM from intake to interview booking.
+**Recruitment agency (client, code private)** · An end-to-end recruitment CRM from intake to interview booking.
 
 **Problem:** recruiters screened every applicant by hand before knowing who fit the role.
 
@@ -190,10 +225,13 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Result:** candidate intake and scoring automated, with a full audit trail on every decision.
 
----
+</details>
+
+<details>
+<summary><b>10. Competitor analysis engine</b> · 300+ videos analyzed</summary>
 
 ## 10. Competitor analysis engine
-**Beauty and D2C brand** · An analysis engine that breaks competitor videos down into what works, and later became the foundation of GrowStation's campaign builder.
+**Beauty and D2C brand (client, code private)** · An analysis engine that breaks competitor videos down into what works, and later became the foundation of GrowStation's campaign builder.
 
 **Problem:** understanding what competitors' videos did well meant watching hundreds of them by hand.
 
@@ -207,12 +245,15 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Result:** 300+ videos analyzed; delivered a 10-chapter brand report, three 10-page competitor reports and 10 priority customer personas.
 
----
+</details>
+
+<details>
+<summary><b>11. Brand bible pipeline</b> · 12 structured sections behind every piece of content</summary>
 
 ## 11. Brand bible pipeline
-**GrowStation** · A multi-agent pipeline that turns what a brand knows about itself into a machine-readable foundation for every content agent.
+**GrowStation (my product)** · A multi-agent pipeline that turns what a brand knows about itself into a machine-readable foundation for every content agent.
 
-**Problem:** AI content drifts off-brand when the agents have no single, structured source of truth about the brand.
+**Problem:** consistent content needs one structured, machine-readable source of truth about the brand that every content agent can read.
 
 **How it works**
 1. Onboarding forms and guided interviews collect the brand's own answers.
@@ -224,27 +265,34 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Result:** a consistent, machine-readable brand foundation behind every piece of GrowStation content.
 
----
+</details>
+
+<details>
+<summary><b>12. LinkedIn posting agent</b> · posts 3 times a day on its own</summary>
 
 ## 12. LinkedIn posting agent
-**GrowStation** · A RAG agent that writes and schedules on-brand LinkedIn posts from a brand knowledge base.
+**GrowStation (internal)** · A RAG agent that writes and publishes on-brand LinkedIn posts in the founder's own voice.
 
-**Problem:** posting consistently takes time every day, and generic AI posts do not sound like the person behind them.
+**Problem:** showing up on LinkedIn every day takes time, and every post has to stay on-brand.
 
 **How it works**
-1. A brand knowledge base is embedded for retrieval.
-2. For each post, the agent retrieves the relevant knowledge.
-3. It writes the post in the brand's voice.
-4. It schedules and publishes 3 times a day.
+1. A brand knowledge base is embedded with Gemini embeddings.
+2. Three times a day, the agent retrieves the relevant knowledge.
+3. Claude writes the post in the founder's first-person voice.
+4. A brand guard checks the post against a forbidden-word list.
+5. The post is published to LinkedIn.
 
-**Stack:** n8n · Claude · Gemini embeddings · Supabase · LinkedIn API
+**Stack:** n8n · Gemini embeddings · Claude · LinkedIn API
 
 **Result:** runs daily on its own, 3 posts a day.
 
----
+</details>
+
+<details>
+<summary><b>13. Beyond the Map</b> · 74 of 74 end-to-end checks passed before launch</summary>
 
 ## 13. Beyond the Map
-**Adventure trips in Egypt, client website** · A cinematic site, a booking flow that holds a spot for 24 hours, and an admin panel the team runs from their phones.
+**Adventure trips in Egypt (client website)** · A cinematic site, a booking flow that holds a spot for 24 hours, and an admin panel the team runs from their phones.
 
 **Problem:** bookings lived in Instagram DMs, with no clear record of who had paid or how many spots were left.
 
@@ -259,31 +307,27 @@ Portfolio with case studies: **[growstation-ai.com/work](https://growstation-ai.
 
 **Result:** bookings move from DMs to one tracked flow, admin login with Face ID or fingerprint, and 74 of 74 end-to-end checks passed before launch.
 
----
+</details>
+
+<details>
+<summary><b>14. Claude Code engineering setup</b> · ships and maintains production apps</summary>
 
 ## 14. Claude Code engineering setup
 **How I build** · The AI coding setup I use to ship GrowStation and client work.
 
-**Problem:** one engineer shipping full-stack products, automations and client systems needs a repeatable way to build, test and review at team speed without dropping quality.
+**What it does:** lets one engineer build, test and fix production apps and client systems with AI coding agents.
 
 **How it works**
 1. Custom skills encode each workflow (frontend, backend, n8n, research, deploys).
 2. Subagents take focused jobs: bulk edits, QA testing in a real browser, fixing.
-3. MCP servers connect the agents to n8n, the database and the browser.
-4. A build, test and fix loop runs until every check is clean, with audit and verify steps before anything ships.
+3. MCP servers connect the agents to tools such as n8n.
+4. A build, test and fix loop runs until every check is clean.
 
 **Stack:** Claude Code · custom skills and subagents · MCP servers · OpenAI Codex
 
-**Result:** ships and maintains production apps, including the projects on this page.
+**Result:** ships and maintains production apps, including GrowStation and client work.
 
----
-
-## Stack
-
-- **AI:** OpenAI, Claude and Gemini APIs · RAG (chunking, embeddings, Supabase pgvector) · structured outputs · multi-agent systems · voice AI (Retell)
-- **Automation:** n8n · webhooks · REST and GraphQL APIs · OAuth · Apify · Apollo · Instantly · Airtable · Google Workspace · Asana · Slack · WhatsApp · Telegram
-- **Apps:** React / Vite · Express / TypeScript · JavaScript · Python · Supabase / PostgreSQL / RLS · Cloudflare Pages and Workers · Docker
-- **AI coding:** Claude Code (custom skills, subagents, MCP servers, build/test/fix loops) · OpenAI Codex
+</details>
 
 ---
 
