@@ -101,9 +101,12 @@ flowchart TB
 ---
 
 <details>
-<summary><b>4. AI automation for teams, Masar Architects</b> · every contact arrives with an Arabic brief and a tailored email</summary>
+<summary>
 
-## 4. AI automation for teams, Masar Architects
+### 4. AI automation for teams, Masar Architects
+
+</summary>
+
 **Masar Architects, Cairo (employer, code private)** · I build AI systems for teams across the company that cut manual work and raise productivity with less time and money. One of them is the sales team's research and outreach pipeline, delivered as CRM-ready sheets.
 
 **Problem:** the sales team researched real-estate developers by hand, and outreach was generic.
@@ -123,9 +126,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>5. Cold email system</b> · every reply stops the sequence on its own</summary>
+<summary>
 
-## 5. Cold email system
+### 5. Cold email system
+
+</summary>
+
 **GrowStation (internal)** · The cold email engine GrowStation runs for itself: it writes, sends, listens and stops on its own.
 
 **Problem:** personal outreach at volume is slow by hand and risky when sends, replies and opt-outs are not tracked.
@@ -145,9 +151,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>6. Voice AI receptionist</b> · most manual phone work removed</summary>
+<summary>
 
-## 6. Voice AI receptionist
+### 6. Voice AI receptionist
+
+</summary>
+
 **Dental clinic (client, code private)** · A voice agent answers the clinic's calls and manages appointments in every doctor's calendar.
 
 **Problem:** staff spent much of the day on the phone booking and rescheduling, and calendars drifted out of sync.
@@ -166,9 +175,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>7. AI meeting and knowledge assistant</b> · searchable audit trail of every decision</summary>
+<summary>
 
-## 7. AI meeting and knowledge assistant
+### 7. AI meeting and knowledge assistant
+
+</summary>
+
 **US client (code private)** · A transcript-to-RAG assistant that remembers client decisions and acts on them.
 
 **Problem:** decisions made in meetings were scattered across notes, and follow-ups depended on memory.
@@ -186,9 +198,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>8. Legal document assistant</b> · faster clause lookup, every step logged</summary>
+<summary>
 
-## 8. Legal document assistant
+### 8. Legal document assistant
+
+</summary>
+
 **Law office, Saudi Arabia (client, code private)** · A contract and case-file RAG assistant that retrieves clauses, summarizes complex text and drafts follow-ups.
 
 **Problem:** finding the right clause across long contracts and case files took hours, with no record of what was checked.
@@ -207,9 +222,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>9. Recruitment CRM</b> · intake and scoring automated</summary>
+<summary>
 
-## 9. Recruitment CRM
+### 9. Recruitment CRM
+
+</summary>
+
 **Recruitment agency (client, code private)** · An end-to-end recruitment CRM from intake to interview booking.
 
 **Problem:** recruiters screened every applicant by hand before knowing who fit the role.
@@ -228,9 +246,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>10. Competitor analysis engine</b> · 300+ videos analyzed</summary>
+<summary>
 
-## 10. Competitor analysis engine
+### 10. Competitor analysis engine
+
+</summary>
+
 **Beauty and D2C brand (client, code private)** · An analysis engine that breaks competitor videos down into what works, and later became the foundation of GrowStation's campaign builder.
 
 **Problem:** understanding what competitors' videos did well meant watching hundreds of them by hand.
@@ -248,9 +269,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>11. Brand bible pipeline</b> · 12 structured sections behind every piece of content</summary>
+<summary>
 
-## 11. Brand bible pipeline
+### 11. Brand bible pipeline
+
+</summary>
+
 **GrowStation (my product)** · A multi-agent pipeline that turns what a brand knows about itself into a machine-readable foundation for every content agent.
 
 **Problem:** consistent content needs one structured, machine-readable source of truth about the brand that every content agent can read.
@@ -268,9 +292,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>12. LinkedIn posting agent</b> · posts 3 times a day on its own</summary>
+<summary>
 
-## 12. LinkedIn posting agent
+### 12. LinkedIn posting agent
+
+</summary>
+
 **GrowStation (internal)** · A RAG agent that writes and publishes on-brand LinkedIn posts in the founder's own voice.
 
 **Problem:** showing up on LinkedIn every day takes time, and every post has to stay on-brand.
@@ -289,9 +316,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>13. Beyond the Map</b> · 74 of 74 end-to-end checks passed before launch</summary>
+<summary>
 
-## 13. Beyond the Map
+### 13. Beyond the Map
+
+</summary>
+
 **Adventure trips in Egypt (client website)** · A cinematic site, a booking flow that holds a spot for 24 hours, and an admin panel the team runs from their phones.
 
 **Problem:** bookings lived in Instagram DMs, with no clear record of who had paid or how many spots were left.
@@ -310,9 +340,12 @@ flowchart TB
 </details>
 
 <details>
-<summary><b>14. Claude Code engineering setup</b> · ships and maintains production apps</summary>
+<summary>
 
-## 14. Claude Code engineering setup
+### 14. Claude Code engineering setup
+
+</summary>
+
 **How I build** · The AI coding setup I use to ship GrowStation and client work.
 
 **What it does:** lets one engineer build, test and fix production apps and client systems with AI coding agents.
