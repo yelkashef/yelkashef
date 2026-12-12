@@ -37,11 +37,11 @@ I build AI systems that take slow, manual work off teams. Today I am the AI Engi
 **Problem:** every tender meant weeks of manual reading across legal, technical and commercial documents, and each reviewer reported findings in a different format.
 
 ```mermaid
-flowchart LR
-    A["Tender, contract and<br/>bidder-query PDFs"] --> B["Parse and chunk"]
-    B --> C["Embed into a<br/>vector database"]
-    C --> D["LLM extraction with structured outputs:<br/>risks, obligations, inconsistencies, key fields"]
-    D --> E["One report, every finding<br/>linked to its source page"]
+flowchart TB
+    A["Tender, contract and bidder-query PDFs"] --> B["Parse and chunk"]
+    B --> C["Embed into a vector database"]
+    C --> D["Extract risks, obligations, inconsistencies<br/>and key fields with structured outputs"]
+    D --> E["One report, every finding linked to its source page"]
 ```
 
 **Stack:** RAG · embeddings · vector database · PDF parsing · structured outputs
@@ -56,11 +56,11 @@ flowchart LR
 **Problem:** small brands need a full marketing team's output without hiring one or learning a dozen tools.
 
 ```mermaid
-flowchart LR
-    A["Onboarding forms and<br/>guided interviews"] --> B["Brand and<br/>competitor analysis"]
-    B --> C["12-section<br/>Brand Bible"]
-    C --> D["Agents plan, create<br/>and schedule content"]
-    D --> E{"Owner<br/>approves"}
+flowchart TB
+    A["Onboarding forms and guided interviews"] --> B["Brand and competitor analysis"]
+    B --> C["12-section Brand Bible"]
+    C --> D["Agents plan, create and schedule content"]
+    D --> E{"Owner approves"}
     E --> F["Publish"]
 ```
 
@@ -76,12 +76,12 @@ flowchart LR
 **Problem:** sales agents did repetitive work by hand (LinkedIn connections, tracking message status, drafting replies), and their existing CRM could not automate it.
 
 ```mermaid
-flowchart LR
-    A["Ideal-customer rules +<br/>daily buying signals"] --> B["Fit, Why and Why now<br/>for every company"]
-    B --> C["AI drafts the next step<br/>in the agent's own style"]
-    C --> D{"Sales agent<br/>approves"}
-    D --> E["LinkedIn, WhatsApp<br/>or email"]
-    E --> F["Replies read, timeline updated,<br/>next step suggested"]
+flowchart TB
+    A["Ideal-customer rules + daily buying signals"] --> B["Fit, Why and Why now for every company"]
+    B --> C["AI drafts the next step in the agent's own style"]
+    C --> D{"Sales agent approves"}
+    D --> E["LinkedIn, WhatsApp or email"]
+    E --> F["Replies read, timeline updated, next step suggested"]
 ```
 
 **What the finished product does**
